@@ -1,0 +1,7 @@
+{
+  "name": "Sugar Stack",
+  "description": "Track your daily sugar intake effortlessly. Snap a photo of your food or drink, and let AI estimate the sugar content to help you stay healthy.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
